@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="290" viewBox="0 0 320 290" fill="none">
+<defs>
+<linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#fffef7"/><stop offset="1" stop-color="#ffedc4"/></linearGradient>
+<linearGradient id="shirt" x2=".8" y2=".85"><stop stop-color="#393943"/><stop offset="1" stop-color="#15151b"/></linearGradient>
+<linearGradient id="gold" x2=".4" y2="1"><stop stop-color="#ffdf71"/><stop offset="1" stop-color="#ee8e15"/></linearGradient>
+<filter id="shadow" x="-40%" width="180%" height="180%"><feDropShadow dx="1" dy="10" stdDeviation="8" flood-color="#9b4a06" flood-opacity=".34"/></filter>
+<path id="spark" d="M0-16Q2-2 13 0Q2 2 0 16Q-2 2-13 0Q-2-2 0-16"/>
+</defs>
+<path d="M0 237C111 246 39 139 17 200S323 194 313 72" stroke="#a95e0e" stroke-width="2.3" stroke-dasharray="6 7" stroke-linecap="round"/>
+<g filter="url(#shadow)">
+<g transform="rotate(-18 150 151)"><rect x="67" y="50" width="151" height="196" rx="19" fill="#25252c"/><rect x="77" y="60" width="131" height="176" rx="11" stroke="#4b4844" stroke-width="2"/></g>
+<g transform="rotate(-3 150 150)"><rect x="84" y="39" width="154" height="201" rx="18" fill="#ba6012"/><rect x="84" y="34" width="154" height="201" rx="18" fill="url(#gold)" stroke="#ffea9e" stroke-width="2"/></g>
+<g transform="rotate(12 179 150)">
+<rect x="105" y="47" width="155" height="201" rx="18" fill="#d58b33"/>
+<rect x="105" y="42" width="155" height="201" rx="18" fill="url(#paper)" stroke="white" stroke-width="2"/>
+<path d="M125 56l-8 11h6l-1 8 9-12h-7z" fill="#ed9a17"/>
+<path d="M166 84L144 92 122 125 144 138 151 128V183Q184 187 215 183V128L222 138 244 125 222 92 200 84Z" fill="#d3ae70" opacity=".45"/>
+<path d="M166 79L144 87 122 120 144 133 151 123V178Q184 182 215 178V123L222 133 244 120 222 87 200 79Q183 89 166 79" fill="url(#shirt)" stroke="#131319" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M166 80C166 101 200 101 200 80M146 89Q157 103 152 124M220 89Q209 103 214 124M153 171Q184 174 213 171M127 115L147 127M219 127L239 115" stroke="#515057" stroke-width="2"/>
+<path d="M201 104l-9 12h7l-2 9 11-14h-8z" fill="#ffbb35"/>
+<path d="M149 204h68" stroke="#e2cfa9" stroke-width="7" stroke-linecap="round"/><path d="M164 218h38" stroke="#ead8b2" stroke-width="5" stroke-linecap="round"/>
+</g></g>
+<use href="#spark" transform="translate(43 64) scale(1.15)" fill="#fff9df"/><use href="#spark" transform="translate(72 38) scale(.55)" fill="#32220f"/><use href="#spark" transform="translate(273 214)" fill="#fff9df"/><use href="#spark" transform="translate(290 185) scale(.58)" fill="#302111"/>
+</svg>

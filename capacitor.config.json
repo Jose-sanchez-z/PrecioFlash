@@ -1,0 +1,8 @@
+{
+  "appId": "com.precioflash.app",
+  "appName": "PrecioFlash",
+  "webDir": "dist",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
