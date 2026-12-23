@@ -124,6 +124,11 @@ export function saveProduct(s, fields, today, at = Date.now()) {
 }
 export function removeProduct(s, id) {
   s.products = s.products.filter((p) => p.id !== id)
+  for (const [key, ids] of Object.entries(s.guideStudy?.links || {})) {
+    const rest = ids.filter((pid) => pid !== id)
+    if (rest.length) s.guideStudy.links[key] = rest
+    else delete s.guideStudy.links[key]
+  }
   for (const facet of ['price', 'min']) delete s.reviews[id + ':' + facet]
   s.attempts = s.attempts.filter((a) => a.productId !== id)
 }

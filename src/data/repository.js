@@ -1,6 +1,6 @@
 import localforage from 'localforage'
 import { migrate } from './migrations.js'
-import { emptyState, validateState } from './backup.js'
+import { emptyState, validateState, VERSION } from './backup.js'
 
 let queue = Promise.resolve()
 function exclusive(name, fn) {
@@ -18,7 +18,7 @@ export function repository(name = 'PrecioFlash') {
     try {
       return migrate(raw)
     } catch (error) {
-      if (raw?.version > 1) throw error
+      if (raw?.version > VERSION) throw error
       const copy = await db.getItem('previous')
       if (!copy) throw error
       return migrate(copy)

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="400" viewBox="70.533 309.333 105.6 88">
+<rect x="36.0" y="307.33331298828125" width="174" height="100" fill="#fcf7f8"/><clipPath id="clip_4">
+<path transform="matrix(.84,0,0,-.84,81.33333,395.3333)" d="M27 84 38 89C40 76 60 76 62 89L73 84 88 70 81 62 72 70 73 62 70 40 72 14H28L30 40 27 62 28 70 19 62 12 70Z" clip-rule="evenodd"/>
+</clipPath>
+<path transform="matrix(.84,0,0,-.84,81.33333,395.3333)" d="M27 84 38 89C40 76 60 76 62 89L73 84 88 70 81 62 72 70 73 62 70 40 72 14H28L30 40 27 62 28 70 19 62 12 70Z" fill="#f4c9d6" fill-rule="evenodd"/>
+<g clip-path="url(#clip_4)">
+<text fill="#1f2a44" xml:space="preserve" transform="matrix(.84 0 -0 .84 81.33333 395.3333)" font-size="13" font-family="Helvetica" font-weight="bold"><tspan y="-54" x="31.5855 40.9715 51.085504 59.028505">HOLA</tspan></text>
+<text fill="#1f2a44" xml:space="preserve" transform="matrix(.84 0 -0 .84 81.33333 395.3333)" font-size="13" font-family="Helvetica" font-weight="bold"><tspan y="-40" x="34.8355 44.2215 53.607503 61.550504">CALI</tspan></text>
+</g>
+<path transform="matrix(.84,0,0,-.84,81.33333,395.3333)" stroke-width="1.1" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#1f2a44" d="M27 84 38 89C40 76 60 76 62 89L73 84 88 70 81 62 72 70 73 62 70 40 72 14H28L30 40 27 62 28 70 19 62 12 70Z"/>
+</svg>

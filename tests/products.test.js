@@ -50,7 +50,7 @@ test('validación, migraciones, historial y reinicio independiente', () => {
   const id = s.products[0].id
   assert.deepEqual(migrate(s), s)
   for (const data of [
-    { version: 2 },
+    { version: 3 },
     { revision: -1 },
     { products: [...s.products, ...s.products] },
     { settings: {} },

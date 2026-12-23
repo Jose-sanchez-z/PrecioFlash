@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto'
 
 export default defineConfig({
   base: './',
+  build: { assetsInlineLimit: 0 },
   plugins: [
     vue(),
     tailwind(),

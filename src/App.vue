@@ -4,6 +4,7 @@ import Documents from './features/Documents.vue'
 import Promotions from './features/Promotions.vue'
 import { watchEffect, watch, ref, nextTick } from 'vue'
 import {
+  BookOpen,
   House,
   Shirt,
   Layers,
@@ -30,14 +31,21 @@ import {
 } from './data/store'
 import Editor from './features/Editor.vue'
 import Products from './features/Products.vue'
+import Guide from './features/guide/Guide.vue'
 import Home from './features/Home.vue'
 const tabs = {
   Hoy: House,
   Productos: Shirt,
+  Guía: BookOpen,
   Practicar: Layers,
   Ajustes: Settings,
 }
 const dialog = ref()
+const guideKey = ref(0)
+function navigate(name) {
+  if (name === 'Guía' && tab.value === 'Guía') guideKey.value++
+  go(name)
+}
 watchEffect(
   () => (document.documentElement.dataset.theme = settings.value.theme),
 )
@@ -83,6 +91,7 @@ watch(sheet, async (value) => {
       /></template>
       <Products v-if="tab === 'Productos'" root />
       <Preferences v-if="tab === 'Ajustes'" />
+      <Guide :key="guideKey" v-if="tab === 'Guía'" />
       <Practice v-if="tab === 'Practicar'" :start="startMode" />
     </main>
     <button
@@ -98,7 +107,7 @@ watch(sheet, async (value) => {
         <button
           v-for="(icon, name) in tabs"
           :class="{ active: tab === name }"
-          @click="go(name)"
+          @click="navigate(name)"
         >
           <component :is="icon" />{{ name }}
         </button>

@@ -1,6 +1,7 @@
 <script setup>
 import {
   Plus,
+  Search,
   Play,
   Timer,
   ChevronRight,
@@ -93,6 +94,14 @@ const count = computed(() => daily(state.value, today.value))
     </div>
     <div class="stack quick">
       <h2>Accesos rápidos</h2>
+      <button class="linkrow" @click="go('Guía', 'quick')">
+        <em><Search /></em
+        ><span
+          >Consulta rápida<small
+            >Prendas, frases, colores y mis palabras</small
+          ></span
+        ><ChevronRight />
+      </button>
       <button class="linkrow" @click="go('Practicar', 'warm')">
         <em><Timer /></em
         ><span>Antes del turno<small>5 minutos · 10 preguntas</small></span

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="400" viewBox="70.533 92.000 105.6 88">
+<rect x="36.0" y="90.0" width="174" height="100" fill="#fcf7f8"/>
+<path transform="matrix(.84,0,0,-.84,81.33333,178)" d="M27 84 12 70 19 62 28 70Z" fill="#f4c9d6" fill-rule="evenodd"/>
+<path transform="matrix(.84,0,0,-.84,81.33333,178)" stroke-width="1.1" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#1f2a44" d="M27 84 12 70 19 62 28 70Z"/>
+<path transform="matrix(.84,0,0,-.84,81.33333,178)" d="M73 84 88 70 81 62 72 70Z" fill="#f4c9d6" fill-rule="evenodd"/>
+<path transform="matrix(.84,0,0,-.84,81.33333,178)" stroke-width="1.1" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#1f2a44" d="M73 84 88 70 81 62 72 70Z"/>
+<path transform="matrix(.84,0,0,-.84,81.33333,178)" d="M27 84 38 89 50 68 62 89 73 84V62L70 40 72 42H28L30 40 27 62Z" fill="#f4c9d6" fill-rule="evenodd"/>
+<path transform="matrix(.84,0,0,-.84,81.33333,178)" stroke-width="1.1" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#1f2a44" d="M27 84 38 89 50 68 62 89 73 84V62L70 40 72 42H28L30 40 27 62Z"/>
+<path transform="matrix(.5544,0,0,-.378,95.61333,178)" d="M33 88 27 70 24 52 47 50 50 60 53 50 76 52 73 70 67 88Z" fill="#f4c9d6" fill-rule="evenodd"/>
+<path transform="matrix(.5544,0,0,-.378,95.61333,178)" stroke-width="1.1" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#1f2a44" d="M33 88 27 70 24 52 47 50 50 60 53 50 76 52 73 70 67 88Z"/>
+<path transform="matrix(.5544,0,0,-.378,95.61333,178)" stroke-width="1.1" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#1f2a44" d="M33.5 83H66.5"/>
+<path transform="matrix(.5544,0,0,-.378,95.61333,178)" stroke-width="1.1" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#1f2a44" d="M50 83V60"/>
+</svg>

@@ -1,10 +1,19 @@
 import { validProduct, validPrices } from '../domain/products.js'
 import { modes } from '../domain/quiz.js'
 import { dateKey } from '../domain/dates.js'
+import { byId } from './garments.js'
+import { emptyStudy, modes as studyModes, lessons } from './study.js'
+export const VERSION = 2
+export const emptyGuide = () => ({
+  guideAttempts: [],
+  guideNotes: {},
+  guideStudy: emptyStudy(),
+})
 const week = [0, 1, 2, 3, 4, 5, 6]
 export function emptyState() {
   return {
-    version: 1,
+    version: VERSION,
+    ...emptyGuide(),
     revision: 0,
     products: [],
     reviews: {},
@@ -113,9 +122,10 @@ export function validateState(s) {
   if (
     !keys(
       s,
-      'version revision products reviews attempts activity promotions settings',
+      'version revision products reviews attempts activity promotions settings guideAttempts guideNotes guideStudy',
     ) ||
-    s.version !== 1 ||
+    s.version !== VERSION ||
+    !validGuide(s) ||
     !int(s.revision) ||
     !settings(s.settings) ||
     !records(s.promotions, validPromotion)
@@ -148,6 +158,7 @@ export function validateState(s) {
     return false
   const products = new Map(s.products.map((p) => [p.id, p]))
   return (
+    validStudy(s.guideStudy, products) &&
     obj(s.activity) &&
     Object.entries(s.activity).every(
       ([k, v]) =>
@@ -188,6 +199,64 @@ export function validateState(s) {
         int(a.ms) &&
         (int(a.given) || str(a.given)),
       3000,
+    )
+  )
+}
+
+function validGuide({ guideAttempts, guideNotes }) {
+  return (
+    list(
+      guideAttempts,
+      (a) =>
+        keys(a, 'at id choice') &&
+        timestamp(a.at) &&
+        byId.has(a.id) &&
+        byId.has(a.choice) &&
+        byId.get(a.id).section === byId.get(a.choice).section,
+      3000,
+    ) &&
+    obj(guideNotes) &&
+    Object.entries(guideNotes).every(
+      ([id, notes]) =>
+        byId.has(id) &&
+        list(
+          notes,
+          (n) =>
+            keys(n, 'phrase presentation sizes') &&
+            Object.values(n).every(label),
+        ),
+    )
+  )
+}
+
+function validStudy(study, products) {
+  const cards = (ids) => list(ids, (id) => byId.has(id)) && unique(ids)
+  return (
+    keys(study, 'favorites difficult links words scores best') &&
+    cards(study.favorites) &&
+    cards(study.difficult) &&
+    obj(study.links) &&
+    Object.entries(study.links).every(
+      ([key, ids]) =>
+        byId.has(key) && list(ids, (pid) => products.has(pid)) && unique(ids),
+    ) &&
+    records(
+      study.words,
+      (w) => keys(w, 'id phrase meaning') && label(w.phrase) && str(w.meaning),
+    ) &&
+    obj(study.scores) &&
+    Object.entries(study.scores).every(
+      ([key, v]) =>
+        Object.hasOwn(studyModes, key) &&
+        keys(v, 'correct total') &&
+        int(v.correct) &&
+        positive(v.total) &&
+        v.correct <= v.total,
+    ) &&
+    obj(study.best) &&
+    Object.entries(study.best).every(
+      ([key, n]) =>
+        /^\d+$/.test(key) && Object.hasOwn(lessons, key) && int(n) && n <= 100,
     )
   )
 }

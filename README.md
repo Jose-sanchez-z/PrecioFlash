@@ -1,6 +1,6 @@
 # PrecioFlash
 
-App de estudio de precios y mínimos en pesos colombianos para web y Android. Funciona en español y guarda la información en el dispositivo. El mazo incluido tiene ocho prendas ficticias.
+App para aprender prendas, practicar la atención al cliente y estudiar precios y mínimos en pesos colombianos en web y Android. Funciona en español y guarda la información en el dispositivo. El mazo incluido tiene ocho prendas ficticias.
 
 ## Primer uso
 
@@ -55,3 +55,38 @@ El workflow `.github/workflows/build-apk.yml` se ejecuta al enviar cambios a mai
 - `src/platform` contiene notificaciones, archivos, PDF y caché offline.
 - `src/styles` contiene los estilos y temas con Tailwind 4 y Manrope local.
 - `tests` ejecuta pruebas con node:test y fake-indexeddb.
+
+## Guía de prendas · fase 4
+
+En **Guía** puedes consultar las 32 páginas de la guía del almacén sin conexión. **Prendas** ofrece 197 fichas en 23 categorías. **Colores** muestra 24 tonos, **Atención** reúne 38 entradas y **Diccionario** incluye 58 términos. El buscador reconoce sinónimos y palabras sin tildes en todas las secciones e incluye los ejemplos que guardes.
+
+En **Prendas**, elige una categoría para estudiar o practicar. Toca una imagen para leer el texto del PDF. En **Mi almacén** puedes añadir ejemplos y editar o eliminar los que guardaste. El quiz **Atiende al cliente** toma una de tus variantes al azar si hay alguna para esa ficha. En caso contrario utiliza la frase de la guía. El catálogo muestra el resultado más reciente de cada ficha entre las últimas 3.000 respuestas de guía. En el resumen puedes repetir los errores.
+
+### Extra
+
+En **Guía → Prendas → Extra**, el selector incluye ropa deportiva, niños y bebé, calzado y tipos de tacón, accesorios, ropa formal y temporada. También puedes buscar «extra» para ver las 38 fichas juntas. Cada una contiene un consejo, la referencia consultada y un dibujo local. En **Mi almacén** puedes añadir tus propias frases, presentaciones y tallas. Los ejemplos de vestuario y de atención son orientativos.
+
+Las etapas 10 a 12 de **Mi ruta** se añaden a las nueve originales. La guía y los precios mantienen historiales separados.
+
+### En el trabajo
+
+- En **Hoy → Consulta rápida** se activa el buscador. También puedes tocar **Guía** y luego el buscador. Si necesitas volver al catálogo desde una práctica, toca **Guía** en la barra inferior.
+- En **Guía → Palabra nueva**, escribe lo que dijo el cliente. Puedes dejar el significado pendiente y completarlo después desde **Diccionario** o desde los resultados de búsqueda.
+- Abre una ficha para marcarla como **Favorita** o **Me cuesta**. La lista **Me cuestan** también incluye las que fallaste en tu último intento. Acertar las retira de esa lista si no tienen marca manual.
+- En **Mis productos**, busca el nombre o código y toca para asociar o quitar. Puedes enlazar varios productos. Los archivados se ocultan y las asociaciones de los eliminados se retiran.
+- El altavoz reproduce un MP3 local. Hay 256 audios para los nombres de las fichas, colores y diccionario, con voz sintética latinoamericana de eSpeak NG. Algunos nombres se repiten. La pronunciación de extranjerismos es aproximada. En web espera a que termine la primera instalación de la caché.
+
+### Guía → Aprender
+
+- **Mi ruta** organiza doce etapas para principiantes. Cada etapa conserva el mejor resultado de una ronda completa. Lograr un 80 % la marca como completada. Puedes abrirlas en cualquier orden.
+- **Práctica** permite reconocer prendas en ambos sentidos o por su descripción. Selecciona una categoría, las favoritas o las que te cuestan. Cada ronda incluye hasta diez fichas.
+- **Cliente completo** tiene tres casos con siete decisiones cada uno. Abre **Lo acordado hasta ahora** si necesitas recordar las preferencias. En los ejercicios de tallas usa los datos del caso y confirma siempre con la marca.
+- También puedes practicar situaciones difíciles, colores y diseños o comparar cortes. **Armar la pinta** acepta cualquiera de las dos combinaciones que cumplen cada petición.
+- El examen mezcla 12 preguntas. **Antes del turno** en la guía permite practicar durante cinco minutos y da prioridad inicial a las fichas que te cuestan. El repaso de precios sigue en **Practicar**.
+- **Progreso** muestra los aciertos por categoría y los resultados de las prácticas. Los ejercicios de las rondas mixtas también suman a su tipo de pregunta.
+
+### Respaldos de la guía
+
+Los respaldos v2 incluyen `guideNotes`, `guideAttempts` y `guideStudy`. Los respaldos v2 de las fases anteriores se abren con el cuaderno, los vínculos y las estadísticas nuevas vacíos. Los intentos y repasos de precios permanecen separados. El repositorio lee v1 sin cambiar los datos originales en disco hasta la siguiente escritura. Importar un archivo v1 reemplaza todo el estado y deja la guía sin ejemplos propios ni respuestas. Exporta una copia antes de reemplazar tus datos. La versión antigua de la app no puede importar v2.
+
+Consulta [Cobertura y créditos](GUIA.md) para ver las páginas incluidas y las ilustraciones utilizadas.

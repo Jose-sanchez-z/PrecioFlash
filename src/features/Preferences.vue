@@ -154,6 +154,10 @@ async function restore() {
         ><p>
           {{ draft.products.length }} productos ·
           {{ draft.attempts.length }} intentos ·
+          {{ draft.guideAttempts.length }} respuestas de guía ·
+          {{ Object.values(draft.guideNotes).flat().length }} ejemplos del
+          almacén · {{ draft.guideStudy.words.length }} palabras propias ·
+          {{ draft.guideStudy.favorites.length }} favoritas ·
           {{ draft.promotions.length }} promociones. Se reemplazarán todos tus
           datos y ajustes.
         </p>
